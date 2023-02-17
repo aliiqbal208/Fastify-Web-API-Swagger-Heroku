@@ -8,7 +8,7 @@
   },
   "scripts": {
     "test": "tap \"test/**/*.test.js\"",
-    "start": "fastify start -l info app.js",
+    "start": "node init && fastify start -l info app.js",
     "info": "fastify print-routes ./routes/users/index.js",
     "serve": "fastify start -w -l info -P app.js",
     "serve:no-info": "fastify start -w -P app.js"
